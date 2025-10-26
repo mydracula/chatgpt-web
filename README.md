@@ -9,6 +9,22 @@ One-Click to get well-designed cross-platform ChatGPT web UI.
 
 一键免费部署你的跨平台私人 ChatGPT 应用。
 
+</div>
+
+## What is ChatGPT Next Web?
+
+ChatGPT Next Web is a privacy-focused, feature-rich ChatGPT client that you can deploy and control yourself. Unlike using ChatGPT directly through OpenAI's website, this project gives you:
+
+- **Privacy & Control**: All your chat data stays in your browser or your own server - no third parties involved
+- **Cost Optimization**: Use your own OpenAI API key and only pay for what you use
+- **Accessibility**: Access ChatGPT from anywhere, even in regions with restrictions
+- **Customization**: Create custom prompt templates, conversation masks, and personalized AI assistants
+- **Flexibility**: Works as a web app (PWA), desktop app, or self-hosted service
+
+Perfect for developers, teams, and individuals who want a powerful, private, and customizable ChatGPT experience.
+
+<div align="center">
+
 [![Web][Web-image]][web-url]
 [![Windows][Windows-image]][download-url]
 [![MacOS][MacOS-image]][download-url]
